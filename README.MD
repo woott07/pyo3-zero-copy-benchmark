@@ -25,7 +25,7 @@ Tested on **1,000,000 floats** with a **window size of 100**:
 ![Benchmark Results](benchmark.png)
 
 ### Key Takeaway
-Passing a standard Python `list` to Rust (`13.2 ms`) is slower than Pandas (`14.9 ms`) because most of the execution time is spent copying 1,000,000 floats across the Python/Rust boundary. Using `rust-numpy` eliminates that copy, dropping execution time to `2.5 ms`—**37.7x faster** than Pure Python and **5.9x faster** than Pandas.
+Passing a standard Python `list` to Rust (`13.2 ms`) is only slightly faster than Pandas (`14.9 ms`) because most of the execution time is spent copying 1,000,000 floats across the Python/Rust boundary. Using `rust-numpy` eliminates that copy, dropping execution time to `2.5 ms`—**37.7x faster** than Pure Python and **5.9x faster** than Pandas.
 
 ## Project Structure
 
